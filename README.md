@@ -11,12 +11,12 @@ See my [Kodi forum thread](https://forum.kodi.tv/showthread.php?tid=388348) for 
 
 ----
 
-#### Audio and Video Enhancements for Fire TV Cube 3 / Fire TV Stick 4K Max
+#### Audio and Video Enhancements for Fire TV Devices
 
-- Magisk module for audio passthrough in Fire OS
-- WIP: Dolby Vision Profile 7 FEL rendering in Fire OS
+- Audio passthrough in Fire OS for the Fire TV 4K Max 2 and Fire TV Cube 3rd Generation
+- Dolby Vision Profile 7 FEL rendering in Fire OS for the Fire TV Cube 3rd Generation
 
-See my [xda forum thread](https://xdaforums.com/t/mod-magisk-root-fireos-7-8-dolby-dd-dd-and-dts-hd-ma-dts-x-passthrough-module.4804107/) for more info.
+See my [xda forum thread](https://xdaforums.com/t/mod-magisk-root-fireos-7-8-fire-tv-av-audio-passthrough-dolby-vision-fel.4804107/) for more info.
 
 ----
 

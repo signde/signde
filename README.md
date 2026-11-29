@@ -1,4 +1,4 @@
-# Current Projects
+## Current Projects
 
 ### [Several skins for avdvplus/p3i based CoreELEC builds](https://forum.kodi.tv/showthread.php?tid=388348)
 
